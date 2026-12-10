@@ -1,0 +1,40 @@
+# ═══════════════════════════════════════════════════════════════════════
+# LinguaVerify AI v5.1 - ULTIMATE EDITION
+# Complete dependency list for 200+ language translation
+# ═══════════════════════════════════════════════════════════════════════
+
+# Web Framework
+Flask==3.0.0
+flask-cors==4.0.0
+Werkzeug==3.0.1
+
+# Deep Learning & Transformers
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# NLP Models
+transformers==4.36.0
+sentence-transformers==2.3.1
+
+# Translation Support
+sentencepiece==0.1.99
+sacremoses==0.1.1
+protobuf==4.25.1
+
+# Language Detection
+langdetect==1.0.9
+
+# Data Processing
+numpy==1.26.2
+pandas==2.1.4
+
+# Utilities
+PyYAML==6.0.1
+tqdm==4.66.1
+
+# Production Server
+gunicorn==21.2.0
+
+# Optional: Accelerated inference
+accelerate==0.25.0

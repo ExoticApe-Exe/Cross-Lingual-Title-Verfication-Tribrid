@@ -1,0 +1,13 @@
+# Python environments and generated files
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local datasets can be large and are not required to run the web app
+data/large_dataset.csv
+
+# Local tooling
+.vscode/
+.idea/
+*.log
