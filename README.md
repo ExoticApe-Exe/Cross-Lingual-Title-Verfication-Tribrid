@@ -129,4 +129,4 @@ This is a development-oriented application, not a hardened public service. The c
 
 ## License and pretrained models
 
-No project license is currently specified. The pretrained LaBSE and NLLB-200 models have their own terms and usage conditions; review those terms on their respective model pages before redistribution or commercial use.
+This project is licensed under the [MIT License](LICENSE). The pretrained LaBSE and NLLB-200 models have their own terms and usage conditions; review those terms on their respective model pages before redistribution or commercial use.
